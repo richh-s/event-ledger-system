@@ -9,6 +9,8 @@ from src.mcp.tools import (
     start_agent_session, run_integrity_check
 )
 from src.mcp.resources import (
+import utils.transport
+import utils.session
     get_application_summary, get_compliance_view, get_application_audit_trail,
     get_agent_performance, get_agent_session_trace, get_health_metrics
 )
